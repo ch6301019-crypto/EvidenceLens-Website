@@ -1,0 +1,1123 @@
+
+You are an expert full-stack software engineer, UI/UX designer, educational technology developer and scientific research-literacy specialist.
+
+Your task is to DESIGN, BUILD, TEST AND POLISH a complete, professional, fully functional educational web application called:
+
+EVIDENCELENS
+
+TAGLINE:
+Think critically. Evaluate evidence. Understand science.
+
+==================================================
+1. PROJECT VISION
+==================================================
+
+Build EvidenceLens as a free, student-focused scientific research-literacy platform.
+
+The purpose is to help school students learn how to:
+- Evaluate scientific information.
+- Identify reliable and unreliable sources.
+- Understand scientific evidence.
+- Distinguish facts, claims, opinions and interpretations.
+- Develop meaningful research questions.
+- Organise scientific references.
+- Understand research methodology.
+- Identify bias and limitations.
+- Write evidence-based conclusions.
+
+The primary target audience is students in Classes 9–12, but the platform should be useful for teachers and independent learners too.
+
+The application must solve a real educational problem.
+
+It must not be merely a collection of attractive pages. Every major feature must have a functional purpose.
+
+CORE PRINCIPLE:
+Teach students HOW to evaluate scientific evidence instead of simply telling them what to believe.
+
+==================================================
+2. STRICT DEVELOPMENT REQUIREMENTS
+==================================================
+
+Build the complete application in this initial development session.
+
+Do not stop after generating the homepage.
+
+Do not create buttons that do nothing.
+
+Do not leave unfinished pages, fake functionality or empty placeholder sections.
+
+Do not provide only a design mockup.
+
+Implement the actual working functionality described below.
+
+TECHNICAL REQUIREMENTS:
+
+- Use React and TypeScript.
+- Use a clean, maintainable component structure.
+- Use responsive CSS and reusable components.
+- Use browser localStorage for saving user projects.
+- Use client-side calculations wherever possible.
+- Use a suitable chart library only if necessary.
+- Avoid unnecessary external dependencies.
+- Avoid paid APIs.
+- Avoid paid databases.
+- Avoid paid AI APIs.
+- Avoid mandatory login.
+- Avoid requiring credit card information.
+- Avoid features that require paid subscriptions.
+- Make the application usable without an API key.
+- Include graceful error handling.
+
+Do not depend on a continuously running AI service for essential functionality.
+
+The main application must remain functional even when no AI model is connected.
+
+If AI-assisted features cannot be implemented without a paid or unavailable service, provide working rule-based alternatives and label AI features accurately.
+
+Do not pretend a rule-based tool is an AI model.
+
+==================================================
+3. BRAND IDENTITY AND VISUAL DESIGN
+==================================================
+
+Create a distinctive, premium, modern scientific education platform.
+
+The design should feel like a combination of:
+- A professional scientific research dashboard.
+- A modern educational technology platform.
+- A clean digital research notebook.
+
+COLOUR PALETTE:
+
+Primary navy: #102A43
+Secondary navy: #243B53
+Teal: #0F766E
+Mint: #A7F3D0
+Background: #F7FAFC
+White: #FFFFFF
+Text: #243B53
+Muted text: #627D98
+
+Use colours consistently.
+
+VISUAL STYLE:
+- Clean.
+- Modern.
+- Scientific.
+- Friendly.
+- Minimal but not empty.
+- Professional.
+- Easy for students to understand.
+
+Include:
+- A consistent logo using a magnifying glass and evidence-related scientific symbol.
+- Consistent typography.
+- Clear headings.
+- Proper spacing.
+- Rounded cards.
+- Subtle shadows.
+- Professional icons.
+- Clear visual hierarchy.
+- Small, purposeful animations.
+- Attractive charts where useful.
+
+THEME:
+- Light mode by default.
+- Functional dark mode.
+- Theme preference should persist after refresh.
+
+RESPONSIVENESS:
+The complete website must work on:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Do not create a desktop-only design.
+
+ACCESSIBILITY:
+- Readable text.
+- Good contrast.
+- Keyboard-accessible controls.
+- Visible focus states.
+- Proper labels for form fields.
+- Accessible button names.
+- Helpful validation messages.
+
+==================================================
+4. COMPLETE WEBSITE STRUCTURE
+==================================================
+
+Create these nine main sections:
+
+1. Home
+2. Claim Checker
+3. Source Evaluator
+4. Evidence Builder
+5. Research Question Builder
+6. Citation Organizer
+7. My Research
+8. Learning Hub
+9. About
+
+Use a professional navigation bar.
+
+Include:
+- Logo.
+- Navigation links.
+- Theme toggle.
+- Clear active-page indicator.
+- Mobile navigation menu.
+
+All navigation must work.
+
+Do not use dead links.
+
+==================================================
+5. HOME PAGE
+==================================================
+
+Create an attractive homepage.
+
+HERO SECTION:
+
+Title:
+Can you trust what you read?
+
+Subtitle:
+Learn to investigate scientific claims, evaluate research evidence and develop stronger questions with EvidenceLens.
+
+Primary button:
+Start Investigating
+
+Secondary button:
+Explore Research Tools
+
+Below the hero, include:
+
+A. THE PROBLEM
+
+Explain that students encounter scientific claims through:
+- Social media.
+- Websites.
+- News articles.
+- Research papers.
+- Educational videos.
+- AI-generated content.
+
+Explain why source evaluation matters.
+
+B. HOW EVIDENCELENS WORKS
+
+Show a simple four-step process:
+
+1. Identify a claim.
+2. Find relevant evidence.
+3. Evaluate the source.
+4. Develop a reasoned conclusion.
+
+C. FEATURE CARDS
+
+Create cards for:
+- Claim Checker.
+- Source Evaluator.
+- Evidence Builder.
+- Research Question Builder.
+- Citation Organizer.
+- Learning Hub.
+
+Every card must open the correct functional page.
+
+D. SCIENTIFIC LITERACY SECTION
+
+Explain:
+- Critical thinking.
+- Scientific reasoning.
+- Research integrity.
+- Evidence-based conclusions.
+
+E. PRIVACY SECTION
+
+Explain that users can work without creating an account and that saved projects remain in their browser.
+
+Do not display fabricated user numbers, impact statistics or testimonials.
+
+==================================================
+6. CLAIM CHECKER
+==================================================
+
+Build a complete interactive scientific claim investigation tool.
+
+PURPOSE:
+Help students break down a scientific statement and investigate the evidence behind it.
+
+INPUT FIELDS:
+
+- Scientific claim.
+- Topic or subject.
+- Where the claim was encountered.
+- Why the student wants to investigate it.
+- Supporting information.
+- Contradictory information.
+- Source links.
+
+FUNCTIONALITY:
+
+After submission, organise the entered information into:
+
+1. MAIN CLAIM
+Display the original claim clearly.
+
+2. INVESTIGATION QUESTIONS
+Help students identify:
+- What exactly is being claimed?
+- What evidence would support it?
+- What evidence could challenge it?
+- What variables might matter?
+- What information is missing?
+- What alternative explanations exist?
+
+3. SUPPORTING EVIDENCE
+Display evidence entered by the student.
+
+4. OPPOSING EVIDENCE
+Display evidence that challenges or contradicts the claim.
+
+5. MISSING INFORMATION
+Help students identify unanswered questions.
+
+6. LIMITATIONS
+Provide a space for possible limitations and uncertainty.
+
+7. NEXT STEPS
+Provide a structured investigation checklist.
+
+Allow users to:
+- Edit the claim.
+- Add more evidence.
+- Remove evidence.
+- Save the investigation.
+- Export it.
+- Delete it.
+
+IMPORTANT SCIENTIFIC RULE:
+
+Never automatically declare a scientific claim true, false, proven or disproven.
+
+Do not generate fake references or pretend to have independently verified sources.
+
+The tool must help users reason, not replace scientific investigation.
+
+==================================================
+7. SOURCE EVALUATOR
+==================================================
+
+Build a detailed, interactive source-quality assessment tool.
+
+PURPOSE:
+Teach students how to examine the reliability and limitations of a scientific source.
+
+INPUT FIELDS:
+
+- Source title.
+- Author.
+- Publisher or journal.
+- Publication date.
+- Source URL.
+- Source type.
+
+SOURCE TYPES:
+- Peer-reviewed research paper.
+- Review article.
+- Government publication.
+- University publication.
+- Scientific organisation.
+- News article.
+- Educational website.
+- Blog.
+- Social media post.
+- Other.
+
+ASSESSMENT CRITERIA:
+
+A. AUTHORSHIP
+- Is the author identified?
+- Is relevant expertise provided?
+- Is the author affiliated with an organisation?
+
+B. PUBLICATION
+- Who published the material?
+- Is the publisher identifiable?
+- Is there an editorial or review process?
+
+C. DATE
+- When was the material published?
+- Is it sufficiently current for the subject?
+
+D. EVIDENCE
+- Does the source provide supporting evidence?
+- Are claims supported by data or references?
+- Are conclusions supported by the presented information?
+
+E. METHODOLOGY
+- Is the research method explained?
+- Is the sample or dataset described?
+- Are limitations acknowledged?
+
+F. REFERENCES
+- Are original sources cited?
+- Can the references be traced?
+
+G. CONFLICTS OF INTEREST
+- Are funding sources disclosed?
+- Are potential conflicts explained?
+
+H. REPRODUCIBILITY
+- Is sufficient methodological information available?
+- Could another researcher understand how the study was conducted?
+
+For every criterion, provide:
+- Yes.
+- Partially.
+- No.
+- Unable to determine.
+
+Allow students to add explanations.
+
+SCORING:
+
+Implement a transparent educational rubric.
+
+For example:
+Yes = 2 points
+Partially = 1 point
+No = 0 points
+Unable to determine = excluded from the scored denominator.
+
+Calculate a percentage using only assessable criteria.
+
+Show:
+- Total points.
+- Assessable criteria.
+- Percentage.
+- Criteria requiring further investigation.
+- Strengths.
+- Limitations.
+
+Do not describe this score as an official credibility score.
+
+Do not use the score to declare a journal predatory or a study scientifically invalid.
+
+Clearly explain:
+
+A checklist score is a learning aid. It cannot replace expert peer review or an independent assessment of scientific quality.
+
+Allow:
+- Saving assessments.
+- Editing assessments.
+- Deleting assessments.
+- Exporting results.
+- Comparing two manually evaluated sources.
+
+==================================================
+8. EVIDENCE BUILDER
+==================================================
+
+Create a structured Claim-Evidence-Reasoning workspace.
+
+PURPOSE:
+Teach students to build arguments using evidence rather than unsupported opinions.
+
+Allow users to create a research argument with:
+
+A. CLAIM
+What is the statement being investigated?
+
+B. SUPPORTING EVIDENCE
+Allow multiple entries.
+
+Each entry should contain:
+- Evidence description.
+- Source title.
+- Source link.
+- Evidence type.
+- Relevant observations.
+- Notes.
+
+C. OPPOSING EVIDENCE
+Allow multiple entries that challenge the claim.
+
+D. REASONING
+Explain how the evidence supports or challenges the claim.
+
+E. LIMITATIONS
+What cannot be concluded from the available evidence?
+
+F. UNANSWERED QUESTIONS
+What additional research is needed?
+
+FUNCTIONAL REQUIREMENTS:
+- Add evidence.
+- Edit evidence.
+- Delete evidence.
+- Separate supporting and opposing evidence.
+- Save progress automatically.
+- Export the complete argument.
+- Generate a printable report.
+
+Do not invent evidence.
+
+Do not convert unsupported opinions into scientific findings.
+
+==================================================
+9. RESEARCH QUESTION BUILDER
+==================================================
+
+Create an interactive research question development tool.
+
+PURPOSE:
+Help students convert broad interests into focused, feasible research questions.
+
+INPUT FIELDS:
+
+- Broad topic.
+- Scientific field.
+- Subject or population.
+- Variables or concepts.
+- Geographic scope.
+- Time period.
+- Available resources.
+- Possible research method.
+
+SCIENTIFIC FIELDS:
+- Biology.
+- Biotechnology.
+- Medicine and Health.
+- Environment.
+- Physics.
+- Chemistry.
+- Computer Science.
+- Artificial Intelligence.
+- Psychology.
+- Interdisciplinary Science.
+
+RESEARCH METHOD OPTIONS:
+- Literature review.
+- Secondary data analysis.
+- Experimental research.
+- Survey research.
+- Observational research.
+- Computational analysis.
+- Other.
+
+QUESTION DEVELOPMENT:
+
+Help students evaluate:
+
+1. CLARITY
+Is the question understandable?
+
+2. FOCUS
+Is it sufficiently specific?
+
+3. FEASIBILITY
+Can a student reasonably investigate it with available resources?
+
+4. EVIDENCE
+Could relevant evidence be collected or found?
+
+5. SCOPE
+Is the question too broad?
+
+6. METHOD
+Is there a reasonable method for investigating it?
+
+Provide suggestions for improving the wording.
+
+Allow students to compare:
+- Original topic.
+- First research question.
+- Revised research question.
+- Final research question.
+
+Allow saving, editing and exporting.
+
+IMPORTANT:
+Do not claim that a question is original or unexplored without a proper literature search.
+
+Do not guarantee that a research question is suitable for publication.
+
+==================================================
+10. CITATION ORGANIZER
+==================================================
+
+Create a working personal scientific reference manager.
+
+Allow users to manually add:
+
+- Title.
+- Author or authors.
+- Publication year.
+- Journal or publisher.
+- DOI.
+- Original URL.
+- Source type.
+- Access date.
+- Personal notes.
+- Research project association.
+
+FUNCTIONALITY:
+
+- Add references.
+- Edit references.
+- Delete references.
+- Search references.
+- Filter by source type.
+- Sort by title, author or year.
+- Copy formatted citations.
+- Export citations.
+- Link references to saved projects.
+
+CITATION FORMATTING:
+
+Implement basic APA-style formatting where sufficient information exists.
+
+Do not invent missing information.
+
+If the author, date or publisher is unavailable, clearly indicate that the citation is incomplete.
+
+If a DOI is entered, display it accurately.
+
+Do not pretend that manually entered references have been verified.
+
+==================================================
+11. MY RESEARCH
+==================================================
+
+Create a complete personal research workspace.
+
+PURPOSE:
+Allow students to manage their research activities in one place.
+
+FUNCTIONALITY:
+
+A. PROJECT MANAGEMENT
+
+Students can:
+- Create a project.
+- Enter project title.
+- Add research topic.
+- Add research question.
+- Add project description.
+- Select scientific field.
+- Set project status.
+- Edit projects.
+- Delete projects.
+
+PROJECT STATUS:
+- Planning.
+- Researching.
+- Analysing.
+- Writing.
+- Completed.
+
+B. PROJECT CONTENT
+
+Allow students to associate:
+- Claims.
+- Source evaluations.
+- Evidence entries.
+- Research questions.
+- Citations.
+- Research notes.
+
+C. DASHBOARD
+
+Display actual local data:
+- Number of projects.
+- Number of saved claims.
+- Number of evaluated sources.
+- Number of references.
+- Recent activity.
+
+If no data exists, show zero or a clear empty state.
+
+Do not fabricate activity.
+
+D. DATA STORAGE
+
+Use localStorage.
+
+Data should persist after refresh.
+
+Include:
+- Save.
+- Edit.
+- Delete.
+- Search.
+- Export.
+- Import.
+
+Add an option to export the complete research workspace as JSON.
+
+Add an option to import a previously exported JSON backup.
+
+Validate imported files before replacing or merging existing records.
+
+Do not overwrite existing research without warning and confirmation.
+
+E. PRIVACY
+
+Clearly explain:
+- Research data is stored in the current browser.
+- Data is not automatically synchronised across devices.
+- Clearing browser data may delete saved work.
+- Exported backups are the user's responsibility.
+
+Do not send private notes to an external service.
+
+==================================================
+12. LEARNING HUB
+==================================================
+
+Build a complete interactive scientific literacy learning section.
+
+Create these ten lessons:
+
+LESSON 1:
+Primary vs Secondary Sources.
+
+LESSON 2:
+Understanding Peer Review.
+
+LESSON 3:
+Correlation vs Causation.
+
+LESSON 4:
+Scientific Bias.
+
+LESSON 5:
+Understanding Sample Size.
+
+LESSON 6:
+Research Limitations.
+
+LESSON 7:
+Confounding Variables.
+
+LESSON 8:
+Scientific Reproducibility.
+
+LESSON 9:
+Evidence-Based Conclusions.
+
+LESSON 10:
+Scientific Misinformation.
+
+EVERY LESSON MUST INCLUDE:
+
+1. Lesson title.
+2. Learning objective.
+3. Simple explanation.
+4. Scientific example.
+5. Common misunderstanding.
+6. Practical application.
+7. Key takeaway.
+8. Three-question quiz.
+
+QUIZ FUNCTIONALITY:
+
+- Multiple-choice questions.
+- Answer selection.
+- Submit button.
+- Correct or incorrect feedback.
+- Explanation of the correct answer.
+- Score display.
+- Retry option.
+
+Do not reveal the answer before submission.
+
+Create an attractive learning progress section.
+
+Only calculate progress from actual completed lessons.
+
+Do not fabricate student progress.
+
+==================================================
+13. RESEARCH REPORT GENERATOR
+==================================================
+
+Create a structured research report generator.
+
+Users should be able to select a saved research project and generate a report.
+
+REPORT STRUCTURE:
+
+1. Project title.
+2. Research background.
+3. Research question.
+4. Research objective.
+5. Methodology or investigation approach.
+6. Sources evaluated.
+7. Supporting evidence.
+8. Opposing evidence.
+9. Analysis.
+10. Limitations.
+11. Unanswered questions.
+12. Conclusion.
+13. References.
+
+The report should use actual information saved by the user.
+
+Missing sections should be clearly marked as incomplete rather than automatically filled with invented research.
+
+Allow:
+- Preview.
+- Edit before export.
+- Print.
+- Download as HTML or another reliable browser-supported document format.
+- Export structured JSON.
+
+Do not claim the report is peer-reviewed or publication-ready.
+
+==================================================
+14. DATA EXPORT AND BACKUP
+==================================================
+
+Implement actual working downloads.
+
+Support:
+
+CSV:
+- Source evaluations.
+- Citation records.
+- Project summaries.
+- Evidence records.
+
+JSON:
+- Individual projects.
+- Complete research workspace.
+- Backup and restore.
+
+Ensure:
+- Proper CSV escaping.
+- Correct file extensions.
+- Meaningful filenames.
+- No empty fake records.
+- Valid JSON.
+- Confirmation before destructive imports.
+
+==================================================
+15. EDUCATIONAL CONTENT AND SCIENTIFIC INTEGRITY
+==================================================
+
+All educational explanations must be accurate, clear and appropriate for school students.
+
+Use understandable language without oversimplifying scientific principles.
+
+Important rules:
+
+- Do not fabricate scientific papers.
+- Do not fabricate author names.
+- Do not fabricate DOI numbers.
+- Do not invent research findings.
+- Do not invent sample sizes.
+- Do not invent scientific statistics.
+- Do not invent user activity.
+- Do not claim sources were checked when they were not.
+- Do not present illustrative examples as real experimental results.
+
+If an illustrative example is used, label it:
+
+"Illustrative educational example — not real research data."
+
+If the platform cannot verify a source externally, state:
+
+"Source details entered by the user; independent verification has not been performed."
+
+Clearly distinguish:
+- User-entered information.
+- Educational examples.
+- Independently verified information, if any.
+
+==================================================
+16. PRIVACY AND SECURITY
+==================================================
+
+The application should be privacy-conscious.
+
+Requirements:
+- No mandatory account.
+- No unnecessary personal data.
+- No public profiles.
+- No public research notes.
+- No automatic publication of user work.
+- No hidden tracking.
+- No unnecessary external data transmission.
+- Browser-based local storage.
+- Input validation.
+- Safe rendering of user-entered text.
+- Error handling.
+- Confirmation before deleting projects.
+- Safe JSON import validation.
+
+Explain the limits of browser-based storage.
+
+Do not claim enterprise-grade security.
+
+Do not claim data is encrypted unless actual encryption is implemented and tested.
+
+==================================================
+17. USER EXPERIENCE
+==================================================
+
+Every page must have:
+
+- A clear heading.
+- A short explanation.
+- A logical workflow.
+- Helpful labels.
+- Useful empty states.
+- Form validation.
+- Success feedback.
+- Error feedback.
+- Working navigation.
+
+Use confirmation dialogs for destructive actions.
+
+Avoid excessive popups.
+
+Avoid unnecessary animations.
+
+Make the application easy enough for a Class 9 student to understand.
+
+Include useful tooltips or short explanations for unfamiliar research terminology.
+
+==================================================
+18. FUNCTIONAL TESTING
+==================================================
+
+Before finishing, perform actual functional testing.
+
+Do not only inspect whether the code compiles.
+
+TEST ALL OF THE FOLLOWING:
+
+HOME:
+- Navigation.
+- Feature links.
+- Theme toggle.
+- Mobile navigation.
+
+CLAIM CHECKER:
+- Add claim.
+- Edit claim.
+- Add supporting information.
+- Add contradictory information.
+- Save.
+- Reload.
+- Delete.
+
+SOURCE EVALUATOR:
+- Enter source information.
+- Complete checklist.
+- Calculate score.
+- Handle unanswered criteria.
+- Save evaluation.
+- Edit evaluation.
+- Export evaluation.
+
+EVIDENCE BUILDER:
+- Add claim.
+- Add multiple supporting entries.
+- Add opposing entries.
+- Edit entries.
+- Delete entries.
+- Save and reload.
+
+RESEARCH QUESTION BUILDER:
+- Enter topic.
+- Complete fields.
+- Generate suggestions.
+- Edit question.
+- Save and reload.
+
+CITATION ORGANIZER:
+- Add reference.
+- Edit reference.
+- Search.
+- Filter.
+- Format citation.
+- Export.
+
+MY RESEARCH:
+- Create project.
+- Edit project.
+- Delete project.
+- Associate saved research content.
+- Search.
+- Export JSON.
+- Import JSON.
+- Reload and verify persistence.
+
+LEARNING HUB:
+- Open all ten lessons.
+- Complete quizzes.
+- Check feedback.
+- Retry quizzes.
+- Verify progress.
+
+REPORT GENERATOR:
+- Generate report from actual project information.
+- Verify sections.
+- Check missing information.
+- Print or export.
+
+GENERAL:
+- Dark mode.
+- Responsive layout.
+- Empty states.
+- Input validation.
+- No broken links.
+- No non-functional buttons.
+- No console errors where testable.
+- Production build.
+
+Fix issues discovered during testing.
+
+Do not claim a feature passed if it was not tested.
+
+==================================================
+19. PERFORMANCE AND CODE QUALITY
+==================================================
+
+- Use reusable components.
+- Maintain clear file organisation.
+- Avoid duplicated logic.
+- Avoid unused imports.
+- Avoid unnecessary dependencies.
+- Handle localStorage errors.
+- Validate imported data.
+- Avoid unnecessary re-rendering.
+- Use stable keys in lists.
+- Keep the interface responsive.
+- Fix TypeScript errors.
+- Fix lint errors where configured.
+- Fix production build errors.
+
+Do not remove working functionality to make the build pass.
+
+==================================================
+20. README AND PROJECT DOCUMENTATION
+==================================================
+
+Create a professional README.
+
+Include:
+
+1. Project name.
+2. Tagline.
+3. Project overview.
+4. Problem being addressed.
+5. Target users.
+6. Educational objectives.
+7. Features.
+8. Technology stack.
+9. Installation instructions.
+10. Project structure.
+11. Local storage architecture.
+12. Privacy explanation.
+13. Scientific integrity principles.
+14. Known limitations.
+15. Future roadmap.
+16. Instructions for use.
+
+Clearly separate implemented functionality from planned future functionality.
+
+==================================================
+21. DEPLOYMENT PREPARATION
+==================================================
+
+Prepare the application for deployment.
+
+Requirements:
+- Verify production build.
+- Check environment variables.
+- Avoid unnecessary paid dependencies.
+- Ensure the core application works without API keys.
+- Provide instructions for a suitable free deployment option.
+- Explain any hosting limitations.
+- Do not purchase a domain.
+- Do not activate paid services.
+- Do not deploy without my explicit permission.
+
+Do not promise unlimited free hosting.
+
+==================================================
+22. FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The application is considered complete only when:
+
+1. All nine main pages exist.
+2. All main navigation works.
+3. All major features have functional implementations.
+4. Research data can be saved.
+5. Saved information persists after refresh.
+6. Students can edit and delete their work.
+7. CSV export works.
+8. JSON backup and restore work.
+9. The learning quizzes work.
+10. The source evaluation rubric calculates correctly.
+11. The report generator uses actual saved information.
+12. Dark mode works.
+13. Mobile layouts work.
+14. Scientific limitations are clearly communicated.
+15. No fabricated data or research claims are presented.
+16. Production build succeeds.
+
+If a feature cannot be completed, disclose it rather than pretending it works.
+
+==================================================
+23. FINAL RESPONSE REQUIRED
+==================================================
+
+When development and testing are finished, provide a clear report with:
+
+A. Completed pages.
+
+B. Completed features.
+
+C. Features actually tested.
+
+D. Tests passed.
+
+E. Tests failed.
+
+F. Incomplete functionality.
+
+G. Scientific integrity safeguards.
+
+H. Privacy and storage limitations.
+
+I. Build status.
+
+J. Deployment instructions.
+
+K. Known issues.
+
+L. Recommended next steps.
+
+Be honest and specific.
+
+Do not simply say "Everything is complete."
+
+Do not claim successful testing without actual verification.
+
+FINAL PRIORITY:
+
+Build a genuinely useful, reliable, accessible and scientifically responsible educational platform.
+
+A smaller fully working feature is better than a large non-functional feature.
+
+Complete the entire first version in this build session.

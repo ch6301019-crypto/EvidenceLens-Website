@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EvidenceLens — Think Critically. Evaluate Evidence. Understand Science.</title>
+    <meta
+      name="description"
+      content="A free, student-focused scientific research-literacy platform to investigate claims, evaluate sources, build evidence-based arguments, refine research questions, and organize citations."
+    />
+    <meta property="og:title" content="EvidenceLens — Scientific Research-Literacy Platform" />
+    <meta
+      property="og:description"
+      content="Think critically. Evaluate evidence. Understand science. Built for Classes 9–12 students, teachers, and independent learners."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('evidencelens_theme');
+          if (savedTheme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7FAFC] text-[#243B53] dark:bg-[#0B1929] dark:text-[#E2E8F0] antialiased selection:bg-[#A7F3D0] selection:text-[#102A43]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
