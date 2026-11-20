@@ -9,6 +9,39 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'serve-sitemap-xml',
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            const reqPath = (req.url || '').split('?')[0];
+            if (reqPath === '/sitemap.xml') {
+              const sitemapPath = path.resolve(__dirname, 'public/sitemap.xml');
+              if (fs.existsSync(sitemapPath)) {
+                res.statusCode = 200;
+                res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+                res.end(fs.readFileSync(sitemapPath, 'utf-8'));
+                return;
+              }
+            }
+            next();
+          });
+        },
+        configurePreviewServer(server) {
+          server.middlewares.use((req, res, next) => {
+            const reqPath = (req.url || '').split('?')[0];
+            if (reqPath === '/sitemap.xml') {
+              const sitemapPath = path.resolve(__dirname, 'dist/sitemap.xml');
+              if (fs.existsSync(sitemapPath)) {
+                res.statusCode = 200;
+                res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+                res.end(fs.readFileSync(sitemapPath, 'utf-8'));
+                return;
+              }
+            }
+            next();
+          });
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
