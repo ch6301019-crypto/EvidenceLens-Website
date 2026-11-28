@@ -23,6 +23,18 @@ It is designed to make research skills more approachable without requiring an ac
 - **Research Report Generator** — Compile structured report drafts from saved project information.
 - **Learning Hub** — Practise essential scientific research-literacy skills through lessons and quizzes.
 
+
+## Screenshots
+
+Here are screenshots of the EvidenceLens application:
+
+![EvidenceLens interface screenshot 1](Screenshot%202026-11-26%20164750.png)
+
+![EvidenceLens interface screenshot 2](Screenshot%202026-11-26%20164807.png)
+
+![EvidenceLens interface screenshot 3](Screenshot%202026-11-26%20164824.png)
+
+
 ---
 
 ## 1. Project Overview
