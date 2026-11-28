@@ -2,6 +2,27 @@
 
 **Think critically. Evaluate evidence. Understand science.**
 
+<p align="center">
+  <a href="https://evidencelens-website.ch6301019.workers.dev/"><strong>🌐 Open the Live Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ch6301019-crypto/EvidenceLens-Website">View Source Code</a>
+</p>
+
+EvidenceLens is a free, browser-based research-literacy workspace for students in **Classes 9–12**, teachers, and independent learners. It helps people investigate scientific claims, evaluate sources, organise supporting and opposing evidence, refine research questions, manage citations, and practise scientific reasoning.
+
+It is designed to make research skills more approachable without requiring an account, paid services, or an external AI API for its core educational tools.
+
+## What You Can Do
+
+- **Claim Checker** — Break down a scientific claim, organise evidence on different sides, and identify gaps and limitations.
+- **Source Evaluator** — Assess source quality using a transparent educational rubric.
+- **Evidence Builder** — Structure arguments using Claim–Evidence–Reasoning (CER).
+- **Research Question Builder** — Refine broad topics into clearer, more feasible research questions.
+- **Citation Organizer** — Manage references and format standard APA-style citations when sufficient details are available.
+- **My Research** — Organise research projects and save or restore workspace backups.
+- **Research Report Generator** — Compile structured report drafts from saved project information.
+- **Learning Hub** — Practise essential scientific research-literacy skills through lessons and quizzes.
+
 ---
 
 ## 1. Project Overview
@@ -120,4 +141,4 @@ EvidenceLens builds into a static client-side bundle (`dist/`) with no required 
 npm run build
 ```
 
-Free static hosting options (such as **GitHub Pages**, **Cloudflare Pages free tier**, or **Vercel/Netlify hobby tiers**) can serve the `dist/` directory. Note that free tiers have provider-specific limits on monthly bandwidth, build minutes, custom domains, or commercial use—always verify current tier quotas before deploying for large classrooms.
+Free static hosting options (such as **GitHub Pages**, **Cloudflare Pages free tier**, or **Vercel/Netlify hobby tiers**) can serve the `dist` directory. Note that free tiers have provider-specific limits on monthly bandwidth, build minutes, custom domains, or commercial use—always verify current tier quotas before deploying for large classrooms.
